@@ -83,3 +83,11 @@ This image displays the hyper link of the image for Shoes and Monthly.
 
 ![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%201/Documentation/Screenshot%20(39).png)
 
+The image below shows us that the page is responsive to various screen sizes.
+
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%201/Documentation/Screenshot%20(43).png)
+
+The image below shows us that the page is responsive to various screen sizes.
+
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%201/Documentation/Screenshot%20(42).png)
+
