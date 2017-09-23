@@ -54,7 +54,7 @@ c. A home page(GitHub User Finder Page)
 
 Registration Screen:
 
-![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/signUp1.JPG)
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/signup1.JPG)
 
 On Click of submit button, Login screen:
 
