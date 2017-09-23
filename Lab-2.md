@@ -17,11 +17,19 @@ I. Choose a username for searching such that the user has at least five follower
 
 Please find the screenshots below for few Github accounts:
 
+Home screen:
+
 ![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/Git1.JPG)
+
+Search for User Account:
 
 ![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/Git2.JPG)
 
+User Account 1:
+
 ![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/Git3.JPG)
+
+User Account 2:
 
 ![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/Git4.JPG)
 
@@ -29,12 +37,14 @@ Please find the screenshots below for few Github accounts:
 
 ![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/Git2.JPG)
 
-3. The app should have the following
+3. The app should have the following:
 a. A registration page
-![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/signIn.JPG)
+
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/SignUp.JPG)
 
 b. A login page
-![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/SignUp.JPG)
+
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/signIn.JPG)
 
 c. A home page(GitHub User Finder Page)
 
@@ -42,4 +52,14 @@ c. A home page(GitHub User Finder Page)
 
 4. When the user registers in the registration page and clicks submit, user should be redirected to login page. After entering credentials in login page, the user should be redirected to home page which is the GitHub User finder page as described earlier.
 
+Registration Screen:
 
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/signUp1.JPG)
+
+On Click of submit button, Login screen:
+
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/signIn1.JPG)
+
+After Login screen, the Home screen for GitHub search:
+
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/Git1.JPG)
