@@ -70,6 +70,7 @@ Steps:1. Define an empty board (3*3)
 ![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202B/Documentation/w1.JPG)
 
 2. Create 2 players
+
 ![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202B/Documentation/w2.JPG)
 
 ![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202B/Documentation/w3.JPG)
