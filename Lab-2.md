@@ -63,3 +63,19 @@ On Click of submit button, Login screen:
 After Login screen, the Home screen for GitHub search:
 
 ![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202/Documentation/Git1.JPG)
+
+
+Part 2: Develop a Tic-Tac-Toe game with Angular JS
+Steps:1. Define an empty board (3*3)
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202B/Documentation/w1.JPG)
+
+2. Create 2 players
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202B/Documentation/w2.JPG)
+
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202B/Documentation/w3.JPG)
+
+3. Create recursive method to fill the blocks until any of the player wins the game.
+
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202B/Documentation/w4.JPG)
+
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%202B/Documentation/w5.JPG)
